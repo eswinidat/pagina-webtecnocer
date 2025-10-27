@@ -5,97 +5,17 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Servicio Informática - Soluciones TI Profesionales</title>
   <meta name="description" content="Servicios de soporte informático, mantenimiento, redes y desarrollo web. Soporte local y remoto para pymes y usuarios particulares."/>
-  <style>
-    :root{
-      --bg:#0f1724; --card:#0b1220; --accent:#06b6d4; --muted:#94a3b8; --glass: rgba(255,255,255,0.04);
-      --radius:12px; --maxw:1100px; --gap:18px;
-      --shadow: 0 6px 20px rgba(2,6,23,0.6);
-    }
-    *{box-sizing:border-box}
-    html,body{height:100%}
-    body{
-      margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
-      background:linear-gradient(180deg,#071024 0%, #081428 60%);color:#e6eef8; -webkit-font-smoothing:antialiased;
-      -moz-osx-font-smoothing:grayscale;line-height:1.45;
-      display:flex;align-items:center;justify-content:center;padding:28px;
-    }
-    .wrap{width:100%;max-width:var(--maxw)}
-
-    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
-    .brand{display:flex;gap:12px;align-items:center}
-    .logo{
-      width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:grid;place-items:center;box-shadow:var(--shadow)
-    }
-    .logo svg{width:32px;height:32px}
-    h1{font-size:1.05rem;margin:0}
-    p.lead{margin:0;color:var(--muted);font-size:0.95rem}
-
-    nav{display:flex;gap:12px}
-    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:8px}
-    nav a.primary{background:var(--accent);color:#022; font-weight:600}
-
-    .hero{display:grid;grid-template-columns:1fr 420px;gap:26px;align-items:stretch;margin-bottom:28px}
-    .card{background:linear-gradient(180deg,var(--card), rgba(11,18,32,0.7));border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
-
-    .hero-left{padding:6px}
-    .kicker{display:inline-block;background:var(--glass);color:var(--accent);padding:6px 10px;border-radius:999px;font-weight:600;margin-bottom:14px}
-    h2{margin:8px 0 10px;font-size:1.6rem}
-    .hero p{color:var(--muted);margin:0 0 16px}
-
-    .features{display:flex;gap:12px;flex-wrap:wrap}
-    .feat{flex:1 1 160px;background:rgba(255,255,255,0.02);padding:12px;border-radius:10px}
-    .feat h4{margin:0 0 6px;font-size:0.95rem}
-    .price{font-size:1.1rem;font-weight:700;color:var(--accent)}
-
-    .hero-right{display:flex;flex-direction:column;gap:12px}
-    .form-row{display:flex;gap:8px}
-    input,textarea,select,button{font:inherit}
-    input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
-    textarea{min-height:110px;resize:vertical}
-    .btn{background:var(--accent);color:#022;padding:10px 14px;border-radius:10px;border:none;cursor:pointer;font-weight:700}
-    .btn.secondary{background:transparent;color:var(--accent);border:1px solid rgba(255,255,255,0.06)}
-
-    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
-    .service{padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);min-height:120px}
-    .service h3{margin:0 0 8px}
-    .service p{color:var(--muted);margin:0}
-
-    .two-cols{display:grid;grid-template-columns:1fr 320px;gap:16px}
-    .testimonials{display:flex;flex-direction:column;gap:12px}
-    .testimonial{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px}
-
-    footer{margin-top:22px;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
-
-    /* responsive */
-    @media (max-width:920px){
-      .hero{grid-template-columns:1fr}
-      .two-cols{grid-template-columns:1fr}
-      .services{grid-template-columns:repeat(2,1fr)}
-    }
-    @media (max-width:560px){
-      nav{display:none}
-      .services{grid-template-columns:1fr}
-    }
-
-    /* small animations */
-    .fade-up{opacity:0;transform:translateY(8px);transition:all .45s cubic-bezier(.2,.9,.3,1)}
-    .fade-up.visible{opacity:1;transform:none}
-
-    .badge{display:inline-block;padding:6px 10px;background:rgba(255,255,255,0.03);border-radius:999px;color:var(--muted);font-size:0.85rem}
-
-    /* contact success */
-    .toast{position:fixed;right:18px;bottom:18px;background:linear-gradient(90deg,#062023,#083246);padding:12px 16px;border-radius:10px;box-shadow:var(--shadow);display:none}
-    .toast.show{display:block}
-
-  </style>
+  
+  <!-- Vincular CSS -->
+  <link rel="stylesheet" href="css/styles.css">
 </head>
+
 <body>
   <div class="wrap">
     <header>
       <div class="brand">
         <div class="logo" aria-hidden="true">
-          <!-- simple chip icon -->
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg viewBox="0 0 24 24" fill="none">
             <rect x="3" y="3" width="18" height="18" rx="4" stroke="white" stroke-opacity="0.12"/>
             <path d="M7 12h10M12 7v10" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85"/>
           </svg>
@@ -116,39 +36,34 @@
       <div class="card hero-left fade-up" id="intro">
         <span class="kicker">Soporte 24/7 · Remoto & Presencial</span>
         <h2>Soluciones informáticas confiables para tu empresa</h2>
-        <p>Brindamos mantenimiento preventivo, soporte en sitio, administración de redes y desarrollo web. Planes escalables para pymes y profesionales independientes.</p>
+        <p>Brindamos mantenimiento preventivo, soporte en sitio, administración de redes y desarrollo web.</p>
 
-        <div class="features" style="margin-top:14px">
-          <div class="feat">
-            <h4>Soporte Remoto</h4>
-            <p class="muted">Diagnóstico rápido y solución en línea.</p>
-          </div>
-          <div class="feat">
-            <h4>Redes & Seguridad</h4>
-            <p class="muted">Instalación y monitoreo de redes seguras.</p>
-          </div>
-          <div class="feat">
-            <h4>Desarrollo Web</h4>
-            <p class="muted">Sitios, tiendas y sistemas a medida.</p>
-          </div>
+        <div class="features">
+          <div class="feat"><h4>Soporte Remoto</h4><p>Diagnóstico rápido y solución en línea.</p></div>
+          <div class="feat"><h4>Redes & Seguridad</h4><p>Instalación y monitoreo de redes seguras.</p></div>
+          <div class="feat"><h4>Desarrollo Web</h4><p>Sitios, tiendas y sistemas a medida.</p></div>
         </div>
 
-        <div style="margin-top:18px;display:flex;gap:10px;align-items:center">
+        <div class="cta">
           <span class="price">Desde S/ 99</span>
           <button class="btn" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Solicitar Cotización</button>
         </div>
       </div>
 
-      <aside class="card hero-right fade-up" aria-labelledby="formTitle">
-        <h3 id="formTitle">Contáctanos</h3>
-        <p style="color:var(--muted);margin-top:4px">Rellena el formulario y te contactamos en menos de 24 horas.</p>
-        <form id="contactForm" onsubmit="return submitForm(event)" style="margin-top:12px">
-          <div class="form-row"><input id="name" placeholder="Nombre completo" required/></div>
-          <div class="form-row"><input id="email" type="email" placeholder="Correo electrónico" required/></div>
-          <div class="form-row"><input id="phone" pattern="[0-9]{9}" placeholder="Teléfono (9 dígitos)" title="9 dígitos" required/></div>
-          <div class="form-row"><select id="service"><option value="soporte">Soporte y Mantenimiento</option><option value="redes">Redes y Seguridad</option><option value="web">Desarrollo Web</option></select></div>
-          <div class="form-row"><textarea id="message" placeholder="Cuéntanos tu necesidad"></textarea></div>
-          <div style="display:flex;gap:10px">
+      <aside class="card hero-right fade-up">
+        <h3>Contáctanos</h3>
+        <p>Rellena el formulario y te contactamos en menos de 24 horas.</p>
+        <form id="contactForm" onsubmit="return submitForm(event)">
+          <input id="name" placeholder="Nombre completo" required/>
+          <input id="email" type="email" placeholder="Correo electrónico" required/>
+          <input id="phone" pattern="[0-9]{9}" placeholder="Teléfono (9 dígitos)" required/>
+          <select id="service">
+            <option value="soporte">Soporte y Mantenimiento</option>
+            <option value="redes">Redes y Seguridad</option>
+            <option value="web">Desarrollo Web</option>
+          </select>
+          <textarea id="message" placeholder="Cuéntanos tu necesidad"></textarea>
+          <div class="form-buttons">
             <button type="submit" class="btn">Enviar</button>
             <button type="button" class="btn secondary" onclick="fillExample()">Ejemplo</button>
           </div>
@@ -157,131 +72,55 @@
     </section>
 
     <section id="servicios" class="card fade-up">
-      <h2 style="margin-top:0">Nuestros Servicios</h2>
+      <h2>Nuestros Servicios</h2>
       <div class="services">
-        <div class="service">
-          <h3>Soporte y Mantenimiento</h3>
-          <p>Mantenimiento preventivo, actualizaciones, limpieza y optimización de equipos.</p>
-        </div>
-        <div class="service">
-          <h3>Redes y Seguridad</h3>
-          <p>Configuración de routers, VLANs, VPNs y políticas de seguridad para proteger tu información.</p>
-        </div>
-        <div class="service">
-          <h3>Desarrollo Web</h3>
-          <p>Sitios corporativos, tiendas online y aplicaciones web con buenas prácticas y SEO básico.</p>
-        </div>
+        <div class="service"><h3>Soporte y Mantenimiento</h3><p>Mantenimiento preventivo y optimización de equipos.</p></div>
+        <div class="service"><h3>Redes y Seguridad</h3><p>Configuración de routers, VPNs y políticas de seguridad.</p></div>
+        <div class="service"><h3>Desarrollo Web</h3><p>Sitios corporativos y tiendas online con SEO básico.</p></div>
       </div>
     </section>
 
-    <section class="two-cols" style="margin-top:14px">
+    <section class="two-cols">
       <div class="card fade-up">
-        <h2 style="margin-top:0">Por qué elegirnos</h2>
-        <ul style="color:var(--muted);padding-left:18px;margin:8px 0">
+        <h2>Por qué elegirnos</h2>
+        <ul>
           <li>Respuesta rápida y soporte claro.</li>
           <li>Soluciones escalables según presupuesto.</li>
           <li>Trabajo documentado y con garantía.</li>
         </ul>
-
-        <h3 style="margin-top:12px">Planes populares</h3>
-        <div style="display:flex;gap:10px;margin-top:8px">
-          <div class="card" style="flex:1;padding:12px">
-            <strong>Essencial</strong>
-            <p style="margin:6px 0" class="muted">S/ 99/mes - Soporte remoto básico</p>
-          </div>
-          <div class="card" style="flex:1;padding:12px">
-            <strong>Profesional</strong>
-            <p style="margin:6px 0" class="muted">S/ 249/mes - Soporte + mantenimiento en sitio</p>
-          </div>
-        </div>
-
       </div>
 
       <aside class="card fade-up">
         <h3>Testimonios</h3>
         <div class="testimonials">
-          <div class="testimonial">
-            <strong>Empresa ABC</strong>
-            <p class="muted">"Solucionaron un problema de red que otros no pudieron resolver. Muy profesionales."</p>
-          </div>
-          <div class="testimonial">
-            <strong>María P.</strong>
-            <p class="muted">"Buen servicio y precio justo. Recomendados."</p>
-          </div>
+          <div class="testimonial"><strong>Empresa ABC</strong><p>"Solucionaron un problema de red que otros no pudieron resolver."</p></div>
+          <div class="testimonial"><strong>María P.</strong><p>"Buen servicio y precio justo. Recomendados."</p></div>
         </div>
       </aside>
     </section>
 
-    <section id="precios" class="card" style="margin-top:14px">
-      <h2 style="margin-top:0">Precios y paquetes</h2>
-      <div style="display:flex;gap:12px;flex-wrap:wrap">
-        <div style="flex:1;min-width:220px;padding:14px;border-radius:12px;background:rgba(255,255,255,0.02)">
-          <h4>Soporte puntual</h4>
-          <p class="muted">Visita técnica o soporte remoto — tarifa por servicio.</p>
-        </div>
-        <div style="flex:1;min-width:220px;padding:14px;border-radius:12px;background:rgba(255,255,255,0.02)">
-          <h4>Mantenimiento mensual</h4>
-          <p class="muted">Planes con revisiones periódicas y prioridad en atención.</p>
-        </div>
+    <section id="precios" class="card fade-up">
+      <h2>Precios y paquetes</h2>
+      <div class="pricing">
+        <div><h4>Soporte puntual</h4><p>Visita técnica o soporte remoto — tarifa por servicio.</p></div>
+        <div><h4>Mantenimiento mensual</h4><p>Planes con revisiones periódicas y prioridad en atención.</p></div>
       </div>
     </section>
 
-    <section id="contacto" class="card" style="margin-top:14px">
-      <h2 style="margin-top:0">Contacto</h2>
-      <p class="muted">Teléfono: 945-000-000 · Correo: contacto@servicioinformatica.local · Dirección: Tu ciudad</p>
-      <p style="margin:6px 0 0;color:var(--muted)">También puedes escribir usando el formulario en la parte superior.</p>
+    <section id="contacto" class="card fade-up">
+      <h2>Contacto</h2>
+      <p>Teléfono: 945-000-000 · Correo: contacto@servicioinformatica.local</p>
     </section>
 
     <footer>
-      <div>
-        <span class="badge">© <span id="year"></span> Servicio Informática</span>
-      </div>
-      <div style="color:var(--muted)">Diseñado por <strong>Tu Equipo TI</strong></div>
+      <div>© <span id="year"></span> Servicio Informática</div>
+      <div>Diseñado por <strong>Tu Equipo TI</strong></div>
     </footer>
-
   </div>
 
   <div class="toast" id="toast">Mensaje enviado. Nos pondremos en contacto pronto.</div>
 
-  <script>
-    // small utilities and interactions
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    function fillExample(){
-      document.getElementById('name').value = 'Empresa Demo';
-      document.getElementById('email').value = 'cliente@demo.com';
-      document.getElementById('phone').value = '945674125';
-      document.getElementById('message').value = 'Necesito soporte para la red y backup de servidores.';
-      document.getElementById('service').value = 'redes';
-    }
-
-    function submitForm(e){
-      e.preventDefault();
-      // simple validation
-      const name = document.getElementById('name').value.trim();
-      const email = document.getElementById('email').value.trim();
-      const phone = document.getElementById('phone').value.trim();
-      if(!name || !email || !phone){
-        alert('Por favor completa los campos obligatorios.');
-        return false;
-      }
-      // simulate send
-      const toast = document.getElementById('toast');
-      toast.classList.add('show');
-      setTimeout(()=>{toast.classList.remove('show')},3500);
-      // clear form
-      document.getElementById('contactForm').reset();
-      return false;
-    }
-
-    // reveal on scroll simple
-    const observer = new IntersectionObserver((entries)=>{
-      entries.forEach(ent =>{
-        if(ent.isIntersecting) ent.target.classList.add('visible');
-      })
-    }, {threshold:0.08});
-    document.querySelectorAll('.fade-up').forEach(el=>observer.observe(el));
-
-  </script>
+  <!-- Vincular JavaScript -->
+  <script src="js/script.js"></script>
 </body>
 </html>

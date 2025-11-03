@@ -36,3 +36,48 @@ footer{margin-top:22px;color:var(--muted);display:flex;justify-content:space-bet
   nav{display:none}
   .services{grid-template-columns:1fr}
 }
+
+
+/* BOTÓN WHATSAPP FLOTANTE */
+.btn-wsp {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  width: 60px;
+  height: 60px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  box-shadow: 0 4px 10px rgba(0,0,0,.3);
+  cursor: pointer;
+  transition: transform .3s ease, opacity .3s ease;
+}
+
+.btn-wsp img {
+  width: 35px;
+  height: 35px;
+  filter: brightness(0) invert(1);
+}
+
+.btn-wsp:hover {
+  transform: scale(1.1);
+  opacity: .9;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .btn-wsp {
+    width: 52px;
+    height: 52px;
+    bottom: 18px;
+    right: 18px;
+  }
+
+  .btn-wsp img {
+    width: 30px;
+    height: 30px;
+  }
+}

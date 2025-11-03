@@ -38,3 +38,30 @@ const observer = new IntersectionObserver(entries=>{
 },{threshold:0.08});
 
 document.querySelectorAll('.fade-up').forEach(el=>observer.observe(el));
+
+// ✅ Carrusel
+document.addEventListener("DOMContentLoaded", () => {
+  const track = document.querySelector(".carousel-track");
+  const images = Array.from(track.children);
+  const nextBtn = document.querySelector(".next");
+  const prevBtn = document.querySelector(".prev");
+
+  let index = 0;
+
+  function updateCarousel() {
+    const width = images[0].getBoundingClientRect().width;
+    track.style.transform = `translateX(${-index * width}px)`;
+  }
+
+  nextBtn.addEventListener("click", () => {
+    index = (index + 1) % images.length;
+    updateCarousel();
+  });
+
+  prevBtn.addEventListener("click", () => {
+    index = (index - 1 + images.length) % images.length;
+    updateCarousel();
+  });
+
+  window.addEventListener("resize", updateCarousel);
+});
